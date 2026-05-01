@@ -1,0 +1,13 @@
+region,country,product_line,quarter,revenue_usd,units_sold,returns,discount_pct,sales_rep
+Middle East & Africa,UAE,Electronics,Q1,480000,1200,17,4.5,Zara Al-Hassan
+Middle East & Africa,UAE,Electronics,Q2,510000,1275,18,4.3,Zara Al-Hassan
+Middle East & Africa,UAE,Appliances,Q1,290000,483,11,6.0,Ahmed Al-Farsi
+Middle East & Africa,UAE,Appliances,Q2,310000,516,12,5.8,Ahmed Al-Farsi
+Middle East & Africa,South Africa,Electronics,Q1,240000,600,10,5.8,Brenda Dlamini
+Middle East & Africa,South Africa,Electronics,Q2,255000,637,11,5.6,Brenda Dlamini
+Middle East & Africa,South Africa,Appliances,Q1,145000,241,6,7.5,Claude Nkosi
+Middle East & Africa,South Africa,Appliances,Q2,155000,258,7,7.2,Claude Nkosi
+Middle East & Africa,Saudi Arabia,Electronics,Q1,380000,950,14,5.0,Dawit Amara
+Middle East & Africa,Saudi Arabia,Electronics,Q2,405000,1012,15,4.8,Dawit Amara
+Middle East & Africa,Saudi Arabia,Appliances,Q1,220000,366,9,6.8,Eve Khalil
+Middle East & Africa,Saudi Arabia,Appliances,Q2,235000,391,10,6.5,Eve Khalil

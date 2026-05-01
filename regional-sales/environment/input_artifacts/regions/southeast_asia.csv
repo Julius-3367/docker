@@ -1,0 +1,13 @@
+region,country,product_line,quarter,revenue_usd,units_sold,returns,discount_pct,sales_rep
+Southeast Asia,Indonesia,Electronics,Q1,490000,1225,20,5.9,Leo Santoso
+Southeast Asia,Indonesia,Electronics,Q2,520000,1300,22,5.7,Leo Santoso
+Southeast Asia,Indonesia,Appliances,Q1,270000,450,11,7.9,Maya Putri
+Southeast Asia,Indonesia,Appliances,Q2,288000,480,12,7.6,Maya Putri
+Southeast Asia,Vietnam,Electronics,Q1,310000,775,13,6.2,Nam Nguyen
+Southeast Asia,Vietnam,Electronics,Q2,330000,825,14,6.0,Nam Nguyen
+Southeast Asia,Vietnam,Appliances,Q1,165000,275,7,8.3,Oanh Tran
+Southeast Asia,Vietnam,Appliances,Q2,176000,293,8,8.0,Oanh Tran
+Southeast Asia,Thailand,Electronics,Q1,380000,950,16,5.5,Pim Wongsiri
+Southeast Asia,Thailand,Electronics,Q2,405000,1012,17,5.3,Pim Wongsiri
+Southeast Asia,Thailand,Appliances,Q1,205000,341,9,7.2,Ratchada Jit
+Southeast Asia,Thailand,Appliances,Q2,219000,365,10,7.0,Ratchada Jit

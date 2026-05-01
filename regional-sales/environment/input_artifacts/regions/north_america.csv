@@ -1,0 +1,13 @@
+region,country,product_line,quarter,revenue_usd,units_sold,returns,discount_pct,sales_rep
+North America,USA,Electronics,Q1,1240000,3100,45,5.2,Alice Chen
+North America,USA,Electronics,Q2,1380000,3450,52,4.8,Alice Chen
+North America,USA,Appliances,Q1,870000,1450,30,6.1,Bob Torres
+North America,USA,Appliances,Q2,920000,1533,28,5.9,Bob Torres
+North America,Canada,Electronics,Q1,430000,1075,18,4.5,Carol Smith
+North America,Canada,Electronics,Q2,460000,1150,21,4.2,Carol Smith
+North America,Canada,Appliances,Q1,210000,350,9,7.0,David Lee
+North America,Canada,Appliances,Q2,225000,375,11,6.8,David Lee
+North America,Mexico,Electronics,Q1,310000,775,14,5.5,Elena Ruiz
+North America,Mexico,Electronics,Q2,335000,837,15,5.3,Elena Ruiz
+North America,Mexico,Appliances,Q1,180000,300,8,8.2,Felix Mora
+North America,Mexico,Appliances,Q2,190000,316,9,7.9,Felix Mora

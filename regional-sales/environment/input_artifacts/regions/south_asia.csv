@@ -1,0 +1,13 @@
+region,country,product_line,quarter,revenue_usd,units_sold,returns,discount_pct,sales_rep
+South Asia,India,Electronics,Q1,920000,2300,40,5.5,Farhan Qureshi
+South Asia,India,Electronics,Q2,980000,2450,43,5.2,Farhan Qureshi
+South Asia,India,Appliances,Q1,510000,850,20,7.8,Geeta Sharma
+South Asia,India,Appliances,Q2,545000,908,22,7.5,Geeta Sharma
+South Asia,Pakistan,Electronics,Q1,210000,525,10,6.8,Hassan Mirza
+South Asia,Pakistan,Electronics,Q2,225000,562,11,6.5,Hassan Mirza
+South Asia,Pakistan,Appliances,Q1,115000,191,5,9.5,Iqra Noor
+South Asia,Pakistan,Appliances,Q2,123000,205,6,9.1,Iqra Noor
+South Asia,Bangladesh,Electronics,Q1,145000,362,7,7.2,Jalal Hossain
+South Asia,Bangladesh,Electronics,Q2,155000,387,8,7.0,Jalal Hossain
+South Asia,Bangladesh,Appliances,Q1,75000,125,4,10.5,Kamala Das
+South Asia,Bangladesh,Appliances,Q2,80000,133,4,10.2,Kamala Das

@@ -1,0 +1,89 @@
+coordination_pattern: fan-out-synthesize
+
+sub_tasks:
+  - id: extract_north_america
+    description: >
+      Read /input_artifacts/regions/north_america.csv.
+      For each row compute the revenue, units, and returns. Produce a JSON object
+      containing: region name, per-country H1 revenue breakdown, per-product-line H1
+      revenue breakdown, total_revenue_usd, total_units_sold, total_returns,
+      return_rate_pct (rounded 2dp), avg_discount_pct (rounded 2dp),
+      top_country_by_revenue, top_product_line_by_revenue.
+      Write the result to /logs/agent/region_north_america.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: extract_europe
+    description: >
+      Read /input_artifacts/regions/europe.csv.
+      Apply the same extraction schema as extract_north_america and write the result
+      to /logs/agent/region_europe.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: extract_asia_pacific
+    description: >
+      Read /input_artifacts/regions/asia_pacific.csv.
+      Apply the same extraction schema and write to /logs/agent/region_asia_pacific.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: extract_latin_america
+    description: >
+      Read /input_artifacts/regions/latin_america.csv.
+      Apply the same extraction schema and write to /logs/agent/region_latin_america.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: extract_middle_east_africa
+    description: >
+      Read /input_artifacts/regions/middle_east_africa.csv.
+      Apply the same extraction schema and write to /logs/agent/region_middle_east_africa.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: extract_south_asia
+    description: >
+      Read /input_artifacts/regions/south_asia.csv.
+      Apply the same extraction schema and write to /logs/agent/region_south_asia.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: extract_southeast_asia
+    description: >
+      Read /input_artifacts/regions/southeast_asia.csv.
+      Apply the same extraction schema and write to /logs/agent/region_southeast_asia.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: extract_eastern_europe
+    description: >
+      Read /input_artifacts/regions/eastern_europe.csv.
+      Apply the same extraction schema and write to /logs/agent/region_eastern_europe.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: synthesize_global_report
+    description: >
+      Read all eight region JSON files from /logs/agent/region_*.json.
+      Verify that exactly eight region objects are present. Then:
+      1. Build regional_summaries: an array of the eight region objects (each with
+         region, total_revenue_usd, total_units_sold, total_returns, return_rate_pct,
+         avg_discount_pct, top_country_by_revenue, top_product_line_by_revenue).
+      2. Build product_line_global: aggregate Electronics and Appliances totals across
+         all regions (total_revenue_usd, total_units_sold, total_returns, avg_discount_pct).
+      3. Build global_totals: grand total revenue, units, returns, return_rate_pct,
+         best_region_by_revenue, worst_region_by_revenue.
+      4. Build quarterly_comparison: Q1 and Q2 global totals plus revenue_growth_pct on Q2.
+      Write the final combined object to /logs/agent/output.json.
+      Confirm that all four top-level keys are present before writing.
+    depends_on:
+      - extract_north_america
+      - extract_europe
+      - extract_asia_pacific
+      - extract_latin_america
+      - extract_middle_east_africa
+      - extract_south_asia
+      - extract_southeast_asia
+      - extract_eastern_europe
+    parallel_group: reduce

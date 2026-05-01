@@ -1,0 +1,13 @@
+region,country,product_line,quarter,revenue_usd,units_sold,returns,discount_pct,sales_rep
+Europe,Germany,Electronics,Q1,980000,2450,38,3.9,Greta Bauer
+Europe,Germany,Electronics,Q2,1050000,2625,41,3.7,Greta Bauer
+Europe,Germany,Appliances,Q1,760000,1266,27,5.5,Hans Müller
+Europe,Germany,Appliances,Q2,810000,1350,29,5.2,Hans Müller
+Europe,France,Electronics,Q1,710000,1775,29,4.4,Isabelle Dupont
+Europe,France,Electronics,Q2,745000,1862,31,4.1,Isabelle Dupont
+Europe,France,Appliances,Q1,520000,866,19,6.3,Jacques Bernard
+Europe,France,Appliances,Q2,555000,925,21,6.0,Jacques Bernard
+Europe,UK,Electronics,Q1,820000,2050,33,4.0,Kate Wilson
+Europe,UK,Electronics,Q2,860000,2150,35,3.8,Kate Wilson
+Europe,UK,Appliances,Q1,590000,983,22,5.8,Liam Patel
+Europe,UK,Appliances,Q2,625000,1041,24,5.5,Liam Patel

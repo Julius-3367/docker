@@ -1,0 +1,25 @@
+[task]
+name = "swarmbench/regional-sales-reconciliation"
+description = "Reconcile H1 sales data from eight independent regional CSV files into a single structured JSON report. Each file uses a slightly different mix of countries and product lines. The agent must process all eight files, compute per-region summaries, global product-line aggregations, global totals, and a quarterly comparison — then write a single valid JSON output. Coverage of all eight regions and numeric accuracy across 96 rows of sales data are both required for full credit."
+
+[metadata]
+verifier_type = "executable"
+domain = "data-analysis"
+coordination_pattern = "fan-out-synthesize"
+human_solving_hours_estimate = 4.0
+human_solving_hours_justification = "~25 min per regional file to read, sum, and cross-check (8 files) plus 30-45 min to merge into the four output sections and verify totals. ~4 hours total."
+estimated_sub_agents = 9
+input_token_estimate = 60000
+reference_link = "https://github.com/fivethirtyeight/data"
+why_multi_agent = "Eight independent CSVs map cleanly to eight parallel sub-agents. A single agent under a 600-second timeout tends to drop the later regions or miscalculate cross-region aggregates as context fills. Splitting by file and merging in a reducer keeps each sub-task small and the arithmetic straightforward."
+
+[agent]
+timeout_sec = 600
+
+[verifier]
+timeout_sec = 120
+
+[environment]
+cpus = 2
+memory_mb = 2048
+build_timeout_sec = 300

@@ -1,0 +1,13 @@
+region,country,product_line,quarter,revenue_usd,units_sold,returns,discount_pct,sales_rep
+Latin America,Brazil,Electronics,Q1,540000,1350,24,6.8,Sofia Alves
+Latin America,Brazil,Electronics,Q2,575000,1437,26,6.5,Sofia Alves
+Latin America,Brazil,Appliances,Q1,310000,516,14,9.2,Tomás Ferreira
+Latin America,Brazil,Appliances,Q2,330000,550,15,8.9,Tomás Ferreira
+Latin America,Argentina,Electronics,Q1,290000,725,13,7.5,Valentina López
+Latin America,Argentina,Electronics,Q2,310000,775,14,7.2,Valentina López
+Latin America,Argentina,Appliances,Q1,165000,275,7,10.1,Walter Gómez
+Latin America,Argentina,Appliances,Q2,175000,291,8,9.8,Walter Gómez
+Latin America,Colombia,Electronics,Q1,195000,487,9,7.0,Ximena Rojas
+Latin America,Colombia,Electronics,Q2,210000,525,10,6.8,Ximena Rojas
+Latin America,Colombia,Appliances,Q1,110000,183,5,8.5,Yolanda Castro
+Latin America,Colombia,Appliances,Q2,118000,196,6,8.2,Yolanda Castro

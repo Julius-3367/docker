@@ -1,0 +1,13 @@
+region,country,product_line,quarter,revenue_usd,units_sold,returns,discount_pct,sales_rep
+Asia Pacific,Japan,Electronics,Q1,1520000,3800,60,2.8,Mia Tanaka
+Asia Pacific,Japan,Electronics,Q2,1610000,4025,64,2.6,Mia Tanaka
+Asia Pacific,Japan,Appliances,Q1,640000,1066,23,4.2,Nao Yamamoto
+Asia Pacific,Japan,Appliances,Q2,680000,1133,25,4.0,Nao Yamamoto
+Asia Pacific,Australia,Electronics,Q1,590000,1475,22,4.9,Owen Clarke
+Asia Pacific,Australia,Electronics,Q2,625000,1562,24,4.7,Owen Clarke
+Asia Pacific,Australia,Appliances,Q1,310000,516,12,6.5,Priya Singh
+Asia Pacific,Australia,Appliances,Q2,330000,550,13,6.2,Priya Singh
+Asia Pacific,South Korea,Electronics,Q1,870000,2175,35,3.5,Quinn Park
+Asia Pacific,South Korea,Electronics,Q2,920000,2300,37,3.3,Quinn Park
+Asia Pacific,South Korea,Appliances,Q1,480000,800,18,5.0,Rachel Kim
+Asia Pacific,South Korea,Appliances,Q2,510000,850,20,4.8,Rachel Kim

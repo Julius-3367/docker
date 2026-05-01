@@ -1,0 +1,117 @@
+{
+  "regional_summaries": [
+    {
+      "region": "North America",
+      "total_revenue_usd": 6750000.0,
+      "total_units_sold": 14711,
+      "total_returns": 260,
+      "return_rate_pct": 1.77,
+      "avg_discount_pct": 5.95,
+      "top_country_by_revenue": "USA",
+      "top_product_line_by_revenue": "Electronics"
+    },
+    {
+      "region": "Europe",
+      "total_revenue_usd": 9025000.0,
+      "total_units_sold": 19343,
+      "total_returns": 349,
+      "return_rate_pct": 1.8,
+      "avg_discount_pct": 4.85,
+      "top_country_by_revenue": "Germany",
+      "top_product_line_by_revenue": "Electronics"
+    },
+    {
+      "region": "Asia Pacific",
+      "total_revenue_usd": 9085000.0,
+      "total_units_sold": 20252,
+      "total_returns": 353,
+      "return_rate_pct": 1.74,
+      "avg_discount_pct": 4.38,
+      "top_country_by_revenue": "Japan",
+      "top_product_line_by_revenue": "Electronics"
+    },
+    {
+      "region": "Latin America",
+      "total_revenue_usd": 3328000.0,
+      "total_units_sold": 7310,
+      "total_returns": 151,
+      "return_rate_pct": 2.07,
+      "avg_discount_pct": 8.04,
+      "top_country_by_revenue": "Brazil",
+      "top_product_line_by_revenue": "Electronics"
+    },
+    {
+      "region": "Middle East & Africa",
+      "total_revenue_usd": 3625000.0,
+      "total_units_sold": 7929,
+      "total_returns": 140,
+      "return_rate_pct": 1.77,
+      "avg_discount_pct": 5.82,
+      "top_country_by_revenue": "UAE",
+      "top_product_line_by_revenue": "Electronics"
+    },
+    {
+      "region": "South Asia",
+      "total_revenue_usd": 4083000.0,
+      "total_units_sold": 8998,
+      "total_returns": 180,
+      "return_rate_pct": 2.0,
+      "avg_discount_pct": 7.73,
+      "top_country_by_revenue": "India",
+      "top_product_line_by_revenue": "Electronics"
+    },
+    {
+      "region": "Southeast Asia",
+      "total_revenue_usd": 3758000.0,
+      "total_units_sold": 8291,
+      "total_returns": 159,
+      "return_rate_pct": 1.92,
+      "avg_discount_pct": 6.72,
+      "top_country_by_revenue": "Indonesia",
+      "top_product_line_by_revenue": "Electronics"
+    },
+    {
+      "region": "Eastern Europe",
+      "total_revenue_usd": 3003000.0,
+      "total_units_sold": 6540,
+      "total_returns": 124,
+      "return_rate_pct": 1.9,
+      "avg_discount_pct": 5.9,
+      "top_country_by_revenue": "Poland",
+      "top_product_line_by_revenue": "Electronics"
+    }
+  ],
+  "product_line_global": {
+    "Electronics": {
+      "total_revenue_usd": 26761000.0,
+      "total_units_sold": 66896,
+      "total_returns": 1093,
+      "avg_discount_pct": 5.2
+    },
+    "Appliances": {
+      "total_revenue_usd": 15896000.0,
+      "total_units_sold": 26478,
+      "total_returns": 623,
+      "avg_discount_pct": 7.14
+    }
+  },
+  "global_totals": {
+    "total_revenue_usd": 42657000.0,
+    "total_units_sold": 93374,
+    "total_returns": 1716,
+    "return_rate_pct": 1.84,
+    "best_region_by_revenue": "Asia Pacific",
+    "worst_region_by_revenue": "Eastern Europe"
+  },
+  "quarterly_comparison": {
+    "Q1": {
+      "total_revenue_usd": 20645000.0,
+      "total_units_sold": 45186
+    },
+    "Q2": {
+      "total_revenue_usd": 22012000.0,
+      "total_units_sold": 48188,
+      "revenue_growth_pct": 6.62
+    }
+  }
+}

@@ -1,0 +1,13 @@
+region,country,product_line,quarter,revenue_usd,units_sold,returns,discount_pct,sales_rep
+Eastern Europe,Poland,Electronics,Q1,420000,1050,17,4.8,Stefan Kowalski
+Eastern Europe,Poland,Electronics,Q2,445000,1112,18,4.6,Stefan Kowalski
+Eastern Europe,Poland,Appliances,Q1,265000,441,10,6.5,Teresa Wiśniewska
+Eastern Europe,Poland,Appliances,Q2,282000,470,11,6.3,Teresa Wiśniewska
+Eastern Europe,Czech Republic,Electronics,Q1,280000,700,11,5.0,Ursula Novak
+Eastern Europe,Czech Republic,Electronics,Q2,298000,745,12,4.8,Ursula Novak
+Eastern Europe,Czech Republic,Appliances,Q1,175000,291,7,6.8,Václav Procházka
+Eastern Europe,Czech Republic,Appliances,Q2,187000,311,8,6.5,Václav Procházka
+Eastern Europe,Romania,Electronics,Q1,195000,487,9,5.5,Wanda Ionescu
+Eastern Europe,Romania,Electronics,Q2,208000,520,10,5.3,Wanda Ionescu
+Eastern Europe,Romania,Appliances,Q1,120000,200,5,7.5,Xenia Popescu
+Eastern Europe,Romania,Appliances,Q2,128000,213,6,7.2,Xenia Popescu
